@@ -1,0 +1,14 @@
+Dec 20 08:12:04 lab sshd[1012]: Accepted publickey for chris from 192.0.2.10 port 51514 ssh2: ED25519 SHA256:exampleonly
+Dec 20 08:30:00 lab CRON[1100]: pam_unix(cron:session): session opened for user root
+Dec 20 09:00:01 lab sshd[2001]: Failed password for invalid user admin from 203.0.113.50 port 40001 ssh2
+Dec 20 09:00:03 lab sshd[2002]: Failed password for invalid user test from 203.0.113.50 port 40002 ssh2
+Dec 20 09:00:05 lab sshd[2003]: Failed password for invalid user oracle from 203.0.113.50 port 40003 ssh2
+Dec 20 09:00:07 lab sshd[2004]: Failed password for invalid user guest from 203.0.113.50 port 40004 ssh2
+Dec 20 11:15:10 lab sshd[3001]: Failed password for chris from 198.51.100.23 port 52001 ssh2
+Dec 20 11:15:20 lab sshd[3002]: Failed password for chris from 198.51.100.23 port 52002 ssh2
+Dec 20 11:15:30 lab sshd[3003]: Failed password for chris from 198.51.100.23 port 52003 ssh2
+Dec 20 11:15:40 lab sshd[3004]: Failed password for chris from 198.51.100.23 port 52004 ssh2
+Dec 20 11:15:50 lab sshd[3005]: Failed password for chris from 198.51.100.23 port 52005 ssh2
+Dec 20 11:16:05 lab sshd[3006]: Accepted password for chris from 198.51.100.23 port 52006 ssh2
+Dec 20 14:40:00 lab sshd[4001]: Failed password for chris from 192.0.2.10 port 53001 ssh2
+Dec 20 14:40:09 lab sshd[4002]: Accepted password for chris from 192.0.2.10 port 53002 ssh2

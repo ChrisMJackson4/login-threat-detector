@@ -1,0 +1,4 @@
+out/
+# Real logs hold usernames and IP addresses. Only the made-up sample gets committed.
+*.log
+!samples/sample-auth.log
